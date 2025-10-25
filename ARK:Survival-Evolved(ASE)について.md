@@ -17,7 +17,7 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 <br>Steam＞ASEのプロパティ＞ベータ<br>
 ベータへの参加の項目を【preaquatica - ASE:Pre-Aquatica】に変更しなければにら鯖で遊ぶことは出来ません
 <details>
-  <summary>1.ゲーム内から名前検索をする方法(クリックで開く)</summary>
+<summary>1.ゲーム内から名前検索をする方法(クリックで開く)</summary>
 個人的非推奨 検索システムがｺﾞﾐなので度々引っかからなくなる報告あり
 <img width="720" height="405" alt="Screenshot 2025-10-26 012955" src="https://github.com/user-attachments/assets/bd705364-fd82-4e93-8a4a-561964f090ce" />
 
@@ -36,22 +36,30 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 </details>
 
 <details>
-  <summary>2.steamからIPアドレスを追加する方法(クリックで開く)</summary>
+<summary>2.steamからIPアドレスを追加する方法(クリックで開く)</summary>
 個人的推奨 3年間で消えたことはない<br>
 <img width="748" height="405" alt="Screenshot 2025-10-26 022416" src="https://github.com/user-attachments/assets/45fc31c2-a13c-4bf3-81ac-30ef74eb9153" />
-  次に、お気に入りの欄を選択して「サーバーを追加」を押します。
+<br>Steam＞表示＞サーバーリスト<br>
 <img width="748" height="405" alt="Screenshot 2025-10-26 022416" src="https://github.com/user-attachments/assets/d79414b6-f4e6-4d07-b8ac-df4c03176d9d" />
-  最後に、下のIPアドレス表のやりたいマップのアドレスをコピペして「このアドレスをお気に入りに追加」を押す。
-  <img src="/img/join/join_2.png" />  
-  ARKを開きサーバー検索からセッションフィルターをお気に入りにすることで入れます
 
++＞IP入力 IP一覧は[こちら](https://playark.jp/docs/ase/) ＞OK
 
-    ※パスワードはセキュリティの関係でDiscordのサーバーに関しての一番上にあります
+<img width="720" height="405" alt="Screenshot 2025-10-26 012955" src="https://github.com/user-attachments/assets/bd705364-fd82-4e93-8a4a-561964f090ce" />
 
+| 設定項目 | 値 |
+|-----|-----|
+|ネームフィルター|にら鯖|
+|マップ|全マップ|
+|ゲームモード|全モード|
+|MODありのセッションを含む|チェック|
+|プレイしたセッションを自動的にお気に入りにする|お好みで|
+|満員セッションの非表示|お好みで|
+|パスワードありを表示|チェックをつける|
+|セッションフィルター|お気に入り|
 </details>
 
 
 
 軽い用語解説
 * Steam(スチーム)は、アメリカのValve Corporationが提供する、PC向けのゲーム配信プラットフォーム。無料で提供されるクライアントソフトをPCにインストールすることで、ゲームの購入、ダウンロード、管理、プレイが一括して行える。ASEにおいてMODの導入はSteam版のみ可能。
-* Discord（ディスコード）は、テキストチャット、音声通話、ビデオ通話、画面共有など、多様な機能を無料で利用できるコミュニケーションサービス。Windows、macOS、Android、iOS、Linux、ウェブブラウザと幅広くサポートされているため、使い勝手の良い。
+* Discord（ディスコード）は、テキストチャット、音声通話、ビデオ通話、画面共有など、多様な機能を無料で利用できるコミュニケーションサービス。Windows、macOS、Android、iOS、Linux、ウェブブラウザと幅広くサポートされているため、使い勝手が良い。
