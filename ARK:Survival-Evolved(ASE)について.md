@@ -1,6 +1,6 @@
-にら鯖ホームページ版は[こちら](https://playark.jp/docs/ase/)
+にら鯖ホームページ版はこちら→[公式ページ](https://playark.jp/docs/ase/)
 ## ARK:Survival Evolved とは?
-Studio Wildcardによって製作された、恐竜をはじめとする古生物が生息する謎の島を舞台にしたオープンワールド恐竜サバイバルアクションゲームです。生物か怪しいのもいます。
+Studio Wildcardによって製作された、恐竜をはじめとする古生物が生息する謎の島を舞台にしたオープンワールド恐竜サバイバルアクションゲームです。中には「本当に生物か？」と疑いたくなるような存在もいます。
 Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Nintendo Switchと複数のプラットフォームで展開されています。
 ### にら鯖ASE参加条件
 1. Steam版のASEを所有していること
@@ -18,7 +18,7 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 ベータへの参加の項目を【preaquatica - ASE:Pre-Aquatica】に変更しなければにら鯖で遊ぶことは出来ません
 <details>
 <summary>1.ゲーム内から名前検索をする方法(クリックで開く)</summary>
-非推奨 度々引っかからなくなる報告あり
+※非推奨：検索結果に表示されない場合があるため、安定しません。
 ASEを開いてサーバー検索の設定を下記の画像もしくは表通りにすること。
 
 <img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/bf3fa431-875a-4409-bbea-e41d68b22963" />
