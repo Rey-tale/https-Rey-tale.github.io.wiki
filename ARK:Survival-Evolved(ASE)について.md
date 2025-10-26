@@ -29,18 +29,17 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 |MODありのセッションを含む|チェック|
 |プレイしたセッションを自動的にお気に入りにする|お好みで|
 |満員セッションの非表示|お好みで|
-|パスワードありを表示|チェックをつける|
+|パスワードありを表示|チェック|
 |セッションフィルター|非公式|
 
 <br>パスワードはDiscordを確認すること
 </details>
 
 <details>
-<summary>2.steamからIPアドレスを追加する方法(クリックで開く)</summary>
+<summary>2.SteamからIPアドレスを追加する方法(クリックで開く)</summary>
 個人的推奨 3年間で消えたことはない<br>
 <img width="748" height="405" alt="Screenshot 2025-10-26 022416" src="https://github.com/user-attachments/assets/45fc31c2-a13c-4bf3-81ac-30ef74eb9153" />
 <br>Steam＞表示＞サーバーリスト<br>
-<img width="748" height="405" alt="Screenshot 2025-10-26 022416" src="https://github.com/user-attachments/assets/d79414b6-f4e6-4d07-b8ac-df4c03176d9d" />
 
 +＞IP入力 IP一覧は[こちら](https://playark.jp/docs/ase/) ＞OK
 
@@ -54,7 +53,7 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 |MODありのセッションを含む|チェック|
 |プレイしたセッションを自動的にお気に入りにする|お好みで|
 |満員セッションの非表示|お好みで|
-|パスワードありを表示|チェックをつける|
+|パスワードありを表示|チェック|
 |セッションフィルター|お気に入り|
 </details>
 
