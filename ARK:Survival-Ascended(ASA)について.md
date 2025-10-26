@@ -1,2 +1,2 @@
 ## ARK:Survival Ascended(ASA)について
-『ARK:Survival Ascended』は、Studio Wildcard、Grove Street Games、Instinct Gamesによって製作された、恐竜が闊歩するオープンワールドでサバイバルに挑むアクションゲーム『ARK: Survival Evolved』を、最新のゲームエンジン「Unreal Engine 5」でリマスターした作品。グラフィックの向上に加え、さまざまな新要素や改善が加えられ、より快適なゲーム体験が楽しめます。
+Studio Wildcard、Grove Street Games、Instinct Gamesによって製作された、恐竜が闊歩するオープンワールドでサバイバルに挑むアクションゲーム『ARK: Survival Evolved』を、最新のゲームエンジン「Unreal Engine 5」でリマスターした作品。グラフィックの向上に加え、さまざまな新要素や改善が加えられ、より快適なゲーム体験が楽しめます。
