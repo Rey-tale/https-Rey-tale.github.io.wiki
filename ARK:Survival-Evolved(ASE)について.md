@@ -19,7 +19,8 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 <details>
 <summary>1.ゲーム内から名前検索をする方法(クリックで開く)</summary>
 個人的非推奨 検索システムがｺﾞﾐなので度々引っかからなくなる報告あり
-<img width="720" height="405" alt="Screenshot 2025-10-26 012955" src="https://github.com/user-attachments/assets/bd705364-fd82-4e93-8a4a-561964f090ce" />
+
+![alt](/assets/images/ASE-Server.png)
 
 | 設定項目 | 値 |
 |-----|-----|
