@@ -12,7 +12,7 @@ Studio Wildcard、Grove Street Games、Instinct Gamesによって製作された
 ### にら鯖参加方法
 <details>
 <summary>ゲーム内から名前検索をする方法(クリックで開く)</summary>
-<img width="720" height="381" alt="Screenshot 2025-10-26 194832" src="https://github.com/user-attachments/assets/23d177c1-962a-474f-87f2-b4919b3c93f3" />
+<img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/5de7aaf0-2947-47fa-be48-6b30ecfd7860" />
 
 | 設定項目 | 値 |
 |-----|-----|
