@@ -18,9 +18,10 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 ベータへの参加の項目を【preaquatica - ASE:Pre-Aquatica】に変更しなければにら鯖で遊ぶことは出来ません
 <details>
 <summary>1.ゲーム内から名前検索をする方法(クリックで開く)</summary>
-個人的非推奨 検索システムがｺﾞﾐなので度々引っかからなくなる報告あり
+非推奨 度々引っかからなくなる報告あり
+ASEを開いてサーバー検索の設定を下記の画像もしくは表通りにすること。
 
-![alt](/assets/images/ASE-Server.png)
+<img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/bf3fa431-875a-4409-bbea-e41d68b22963" />
 
 | 設定項目 | 値 |
 |-----|-----|
@@ -38,13 +39,18 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 
 <details>
 <summary>2.SteamからIPアドレスを追加する方法(クリックで開く)</summary>
-個人的推奨 3年間で消えたことはない<br>
-<img width="748" height="405" alt="Screenshot 2025-10-26 022416" src="https://github.com/user-attachments/assets/45fc31c2-a13c-4bf3-81ac-30ef74eb9153" />
-<br>Steam＞表示＞サーバーリスト<br>
+GeForce NOW経由でプレイ希望者はこちらの方法は使えません。<br>
+Steam＞表示＞サーバーリスト<br>
 
-+＞IP入力 IP一覧は[こちら](https://playark.jp/docs/ase/) ＞OK
+<img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/98097c0e-fe6b-4a91-a46f-e0f2c25855db" />
 
-<img width="720" height="405" alt="Screenshot 2025-10-26 012955" src="https://github.com/user-attachments/assets/bd705364-fd82-4e93-8a4a-561964f090ce" />
++＞IP入力 IP一覧は[こちら](https://playark.jp/docs/ase/) ＞OK<br>
+
+<img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/11fe1243-69d3-44f8-85ef-d634693362b6" />
+
+その後はASEを開いてサーバー検索の設定を下記の表通りにすること。
+
+<img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/bf3fa431-875a-4409-bbea-e41d68b22963" />
 
 | 設定項目 | 値 |
 |-----|-----|
@@ -56,6 +62,8 @@ Steam、EPIC、Microsoft Store、macOS、Linux、PlayStation 4(5)、Xbox、Ninte
 |満員セッションの非表示|お好みで|
 |パスワードありを表示|チェック|
 |セッションフィルター|お気に入り|
+
+<br>パスワードはDiscordを確認すること
 </details>
 
 
