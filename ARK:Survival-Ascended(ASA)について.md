@@ -25,3 +25,6 @@ Studio Wildcard、Grove Street Games、Instinct Gamesによって製作された
 
 <br>パスワードはDiscordを確認すること
 </details>
+
+軽い用語解説
+* Discord（ディスコード）は、テキストチャット、音声通話、ビデオ通話、画面共有など、多様な機能を無料で利用できるコミュニケーションサービス。Windows、macOS、Android、iOS、Linux、ウェブブラウザと幅広くサポートされているため、使い勝手が良い。
