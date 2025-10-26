@@ -14,7 +14,8 @@ Xbox配置コントローラーの方はxボタン長押しで出てくるリン
 もらえるポイント(30分毎)|20|40|70|120|150
 
 ## ポイントの送り方
-<img width="720" height="367" alt="Screenshot 2025-10-26 223553" src="https://github.com/user-attachments/assets/efc3a730-f766-45b5-86cb-8d9546a48c3f" />
+
+<img width="720" height="405" alt="Image" src="https://github.com/user-attachments/assets/4f369401-0905-453e-aea3-884e6998484a" />
 
 Arkshopを開いて画面左上部に購入 売却 ポイント送信 と並んでいるので、ポイント送信を選択し送りたい相手の横にある「Teade」の数字を送りたいポイント分入力し、「Teade」を押すことでポイント送信が可能です。
 ## 売買できるアイテムと値段  
