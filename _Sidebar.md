@@ -2,5 +2,5 @@
 * [ARK:Survival Ascended(ASA)について](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/ARK:Survival-Ascended(ASA)%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   * [にら鯖ASA設定](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E8%A8%AD%E5%AE%9A)
   * [にら鯖ASA導入MOD](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96%E5%B0%8E%E5%85%A5MOD)
-  * [にら鯖](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%86%85%E3%81%AE%E4%BE%BF%E5%88%A9%E6%A9%9F%E8%83%BD%E3%81%A8%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+  * [にら鯖ASAサーバー内の便利機能とポイントについて](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%86%85%E3%81%AE%E4%BE%BF%E5%88%A9%E6%A9%9F%E8%83%BD%E3%81%A8%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   * [にら鯖サポートについて](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
