@@ -8,7 +8,7 @@ Pelayori's Cryo Storage (Crossplay!)  | [MODページ](https://www.curseforge.co
 Arkitect Structures Remastered  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/arkitect-structures-remastered) | 建材追加
 Greenhouse Glass Fix  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/greenhouse-glass-fix) | 建材追加
 Klinger Additional Rustic Building  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/klinger-additional-rustic-building) | 建材追加
-Element And Tribute Transfers [Open Source]  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/open-source-element-and-tribute-transfers) | 転送不可アイテムを転送可能にする(エクスティンクション・アストレオスの2マップは未導入)
+Element And Tribute Transfers [Open Source]  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/open-source-element-and-tribute-transfers) | 転送不可アイテムを転送可能にする <br>エクスティンクション・アストレオスの2マップは未導入
 Admin Panel  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/admin-panel) | サーバー管理等に使うMOD
 Inventory Backup Saver  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/inventory-backup-saver) | サーバー管理等に使うMOD
 ASA Api Utils  | [MODページ](https://www.curseforge.com/ark-survival-ascended/mods/asa-api-utils) | サーバー管理等に使うMOD
