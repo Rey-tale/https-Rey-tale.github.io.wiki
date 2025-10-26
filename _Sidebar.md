@@ -9,3 +9,4 @@
   * [にら鯖ASAサーバー内のポイントについて](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%86%85%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   * [にら鯖ASAサーバー内のブリーディング関係便利機能](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%86%85%E3%81%AE%E3%83%96%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E9%96%A2%E4%BF%82%E4%BE%BF%E5%88%A9%E6%A9%9F%E8%83%BD)
   * [にら鯖ASAサポートについて](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%81%AB%E3%82%89%E9%AF%96ASA%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [サブスクリプションとチケットについて](https://github.com/Rey-tale/https-Rey-tale.github.io/wiki/%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A8%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
